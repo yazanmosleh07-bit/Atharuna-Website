@@ -1,9 +1,13 @@
+/* ---------- Variables ---------- */
 :root{
     --darkbrown: #3D1308;
     --cream: #FBF6EE;
     --mapcolor: #E8D5B5;
+    --mapbg: #F3EADB;
+    --water: #D8EDFF;
 }
 
+/* ---------- Reset & base ---------- */
 *{
     box-sizing: border-box;
     margin: 0;
@@ -16,6 +20,7 @@ body{
     font-family: 'Playfair Display', serif;
 }
 
+/* ---------- Navbar ---------- */
 header{
     background-color: var(--darkbrown);
     display: flex;
@@ -35,20 +40,54 @@ nav{
     gap: 32px;
 }
 
-.active{
+nav a.active{
     border-bottom: 3px solid var(--cream);
 }
+
+/* ---------- Main content ---------- */
 main{
     text-align: center;
-    font-size: 2rem;
+    padding: 16px;
 }
+
+h1{
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.subtitle{
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* ---------- Map ---------- */
 .map-box{
-    background: #F3EADB;
+    background: var(--mapbg);
     border-radius: 24px;
     max-width: 550px;
     margin: 0 auto;
-    margin-top: 80px;
-    height: 400px;
-    padding: 16px;
+    padding: 24px;
+}
 
+.map-box svg{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.city{
+    fill: var(--mapcolor);
+    stroke: var(--darkbrown);
+    stroke-width: 2;
+    cursor: pointer;
+    transition: fill 0.2s;
+}
+
+.city:hover,
+.city.selected{
+    fill: var(--darkbrown);
+}
+
+.water{
+    fill: var(--water);
 }
