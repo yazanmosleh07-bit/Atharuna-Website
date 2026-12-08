@@ -91,3 +91,29 @@ h1{
 .water{
     fill: var(--water);
 }
+
+
+
+.city path{
+    fill: var(--mapcolor);
+    stroke: var(--darkbrown);
+    stroke-width: 2;
+    cursor: pointer;
+    transition: fill 0.2s;
+}
+
+.city circle{
+    fill: var(--darkbrown);
+    pointer-events: none;
+    transition: fill 0.2s;
+}
+
+.city:hover path,
+.city.selected path{
+    fill: var(--darkbrown);
+}
+
+.city:hover circle,
+.city.selected circle{
+    fill: #E8DCE0;
+}
