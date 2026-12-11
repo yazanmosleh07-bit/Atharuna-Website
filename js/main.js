@@ -1,16 +1,27 @@
 const cities = document.querySelectorAll('.city');
+const label = document.getElementById('city-label');
+const defaultText = 'Hover over a city';
+const names = {};
+
+// load the display names from the same JSON the city page uses
+fetch('data/cities.json')
+    .then(function (res) { return res.json(); })
+    .then(function (data) {
+        for (const id in data) {
+            names[id] = data[id].name;
+        }
+    });
 
 cities.forEach(function (city) {
+    city.addEventListener('mouseenter', function () {
+        label.textContent = names[city.id] || city.id;
+    });
+
+    city.addEventListener('mouseleave', function () {
+        label.textContent = defaultText;
+    });
+
     city.addEventListener('click', function () {
-        // 1. clear the old selection
-        cities.forEach(function (c) {
-            c.classList.remove('selected');
-        });
-
-        // 2. mark the clicked one
-        city.classList.add('selected');
-
-        // 3. show its name under the map
-        document.getElementById('info').textContent = city.id;
+        window.location.href = 'city.html?city=' + city.id;
     });
 });

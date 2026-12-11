@@ -1,32 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <link rel="stylesheet" href="css/style.css">
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Atharuna</title>
+        <title>About | Atharuna</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
     </head>
-
-
     <body>
-
-
         <header>
-    <a href="index.html" class="logo">Atharuna أثرنا</a>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html" class="active">About</a>
-    </nav>
-</header>
-        <main><h1>Discover Jordan's Historical Places</h1><div class="map-box"></div>
-        <p class="subtitle">Select a city on the map to explore its sites</p>
+            <a href="index.html" class="logo">Atharuna أثرنا</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+            </nav>
+        </header>
+
+        <main class="about-page">
+            <h1>About Atharuna</h1>
+
+            <section>
+    <h2>About the project</h2>
+    <p>
+        Atharuna is a university project, built by a Computer Science student at
+        Al-Zaytoonah University of Jordan. It began as a requirements analysis for a
+        tourism website: who it is for, what tasks visitors need to do, and which features
+        matter most. It was then designed and built from scratch, step by step.
+    </p>
+    <p>
+        The goal is simple: make it easy for a visitor to pick a place on the map and
+        quickly learn which historical sites are worth seeing there. The site is in English
+        for now, since it is the common language of most tourists, and it keeps the content
+        small and focused on history rather than trying to cover everything.
+    </p>
+</section>
+
+<section>
+    <h2>Built with</h2>
+    <ul>
+        <li><strong>HTML and CSS</strong> for the pages, layout and design.</li>
+        <li><strong>JavaScript</strong> for the interactive map and for filling each city page.</li>
+        <li><strong>An SVG map</strong> of Jordan's governorates, where every region is its own clickable shape.</li>
+        <li><strong>JSON</strong> to store the cities and sites, so new places can be added without changing the code.</li>
+        <li><strong>Playfair Display</strong> from Google Fonts for the typography.</li>
+        <li><strong>Wikimedia Commons</strong> for the freely licensed photos.</li>
+    </ul>
+</section>
         </main>
-        
+
+        <script src="js/about.js"></script>
     </body>
-
-
-
-</html >
+</html>

@@ -1,0 +1,263 @@
+{
+  "irbid": {
+    "name": "Irbid",
+    "intro": "Irbid Governorate in the far north is home to some of Jordan's best-known Decapolis cities, a league of Greco-Roman cities in the region.",
+    "sites": [
+      {
+        "name": "Umm Qais (Gadara)",
+        "description": "An ancient Decapolis city known for its black basalt theater and its views over the Sea of Galilee and the Golan Heights.",
+        "image": "images/sites/umm-qais.jpg",
+        "imageAlt": "Basalt theater at Umm Qais",
+        "wiki": "https://en.wikipedia.org/wiki/Umm_Qais"
+      },
+      {
+        "name": "Pella (Tabaqat Fahl)",
+        "description": "A Decapolis city in the Jordan Valley with remains spanning thousands of years, from prehistoric times to the Islamic period.",
+        "image": "images/sites/pella.jpg",
+        "imageAlt": "Ruins of Pella in the Jordan Valley",
+        "wiki": "https://en.wikipedia.org/wiki/Pella,_Jordan"
+      }
+    ]
+  },
+  "ajloun": {
+    "name": "Ajloun",
+    "intro": "Ajloun is a hilly, green governorate in the north, best known for its medieval castle overlooking the Jordan Valley.",
+    "sites": [
+      {
+        "name": "Ajloun Castle",
+        "description": "A 12th-century Ayyubid castle built on a hilltop by a general of Saladin to defend the region against the Crusaders.",
+        "image": "images/sites/ajloun-castle.jpg",
+        "imageAlt": "Ajloun Castle on its hilltop",
+        "wiki": "https://en.wikipedia.org/wiki/Ajloun_Castle"
+      },
+      {
+        "name": "Mar Elias",
+        "description": "Ruins of a Byzantine church in an area traditionally linked to the prophet Elijah (Mar Elias in Arabic).",
+        "image": "images/sites/mar-elias.jpg",
+        "imageAlt": "Ruins of the church at Mar Elias",
+        "wiki": "https://en.wikipedia.org/wiki/Tell_Mar_Elias"
+      }
+    ]
+  },
+  "jerash": {
+    "name": "Jerash",
+    "intro": "Jerash is home to Gerasa, one of the best-preserved Roman provincial cities in the world, with long colonnaded streets, temples and theaters.",
+    "sites": [
+      {
+        "name": "Hadrian's Arch",
+        "description": "A monumental gateway built around 130 AD to honor the visit of the Roman emperor Hadrian.",
+        "image": "images/sites/hadrians-arch.jpg",
+        "imageAlt": "Hadrian's Arch at Jerash",
+        "wiki": "https://en.wikipedia.org/wiki/Arch_of_Hadrian_(Jerash)"
+      },
+      {
+        "name": "Oval Plaza",
+        "description": "An unusual oval-shaped forum surrounded by columns, at the start of the city's main colonnaded street.",
+        "image": "images/sites/oval-plaza.jpg",
+        "imageAlt": "Columns around the Oval Plaza in Jerash",
+        "wiki": "https://en.wikipedia.org/wiki/Jerash"
+      },
+      {
+        "name": "Temple of Artemis",
+        "description": "A 2nd-century temple dedicated to Artemis, the patron goddess of Gerasa, with tall surviving columns.",
+        "image": "images/sites/temple-of-artemis.jpg",
+        "imageAlt": "Columns of the Temple of Artemis",
+        "wiki": "https://en.wikipedia.org/wiki/Temple_of_Artemis,_Jerash"
+      }
+    ]
+  },
+  "mafraq": {
+    "name": "Mafraq",
+    "intro": "Mafraq covers the large northeastern desert plateau, where black volcanic basalt shaped how ancient towns were built.",
+    "sites": [
+      {
+        "name": "Umm al-Jimal",
+        "description": "A town built almost entirely of black basalt, inhabited from the Roman period through the Byzantine and early Islamic eras.",
+        "image": "images/sites/umm-al-jimal.jpg",
+        "imageAlt": "Basalt buildings at Umm al-Jimal",
+        "wiki": "https://en.wikipedia.org/wiki/Umm_el-Jimal"
+      },
+      {
+        "name": "Qasr Burqu'",
+        "description": "A remote desert fort next to a seasonal pool in the eastern desert, with remains from several periods.",
+        "image": "images/sites/qasr-burqu.jpg",
+        "imageAlt": "Qasr Burqu' in the eastern desert",
+        "wiki": "https://en.wikipedia.org/wiki/Qasr_Burqu%27"
+      }
+    ]
+  },
+  "zarqa": {
+    "name": "Zarqa",
+    "intro": "Zarqa Governorate stretches east into the desert, where early Islamic rulers built palaces and a basalt fortress guarded an oasis.",
+    "sites": [
+      {
+        "name": "Qusayr Amra",
+        "description": "An early 8th-century Umayyad desert retreat, a UNESCO World Heritage Site famous for its well-preserved wall paintings.",
+        "image": "images/sites/qusayr-amra.jpg",
+        "imageAlt": "Qusayr Amra desert castle",
+        "wiki": "https://en.wikipedia.org/wiki/Qusayr_%27Amra"
+      },
+      {
+        "name": "Azraq Castle",
+        "description": "A black basalt fortress beside the Azraq oasis, used in different periods and by T. E. Lawrence as a base during the Arab Revolt.",
+        "image": "images/sites/azraq-castle.jpg",
+        "imageAlt": "Azraq Castle built of black basalt",
+        "wiki": "https://en.wikipedia.org/wiki/Qasr_al-Azraq"
+      }
+    ]
+  },
+  "amman": {
+    "name": "Amman",
+    "intro": "Jordan's capital was known in ancient times as Rabbath Ammon and later Philadelphia, and its hills still carry layers of Roman, Byzantine and Umayyad history.",
+    "sites": [
+      {
+        "name": "Amman Citadel",
+        "description": "A hilltop site (Jabal al-Qal'a) with the Roman Temple of Hercules, a Byzantine church and an Umayyad palace complex.",
+        "image": "images/sites/amman-citadel.jpg",
+        "imageAlt": "Temple of Hercules at the Amman Citadel",
+        "wiki": "https://en.wikipedia.org/wiki/Amman_Citadel"
+      },
+      {
+        "name": "Roman Theater",
+        "description": "A large 2nd-century Roman theater carved into the hillside in downtown Amman, still used for events today.",
+        "image": "images/sites/roman-theater.jpg",
+        "imageAlt": "The Roman Theater in downtown Amman",
+        "wiki": "https://en.wikipedia.org/wiki/Roman_Theatre_(Amman)"
+      }
+    ]
+  },
+  "balqa": {
+    "name": "Balqa",
+    "intro": "Balqa lies between the hills and the Jordan Valley, with an Ottoman-era hill town and an ancient mound in the valley.",
+    "sites": [
+      {
+        "name": "As-Salt",
+        "description": "A hillside town with Ottoman-era buildings of yellow limestone, a UNESCO World Heritage Site since 2021.",
+        "image": "images/sites/as-salt.jpg",
+        "imageAlt": "Yellow stone buildings of As-Salt",
+        "wiki": "https://en.wikipedia.org/wiki/As-Salt"
+      },
+      {
+        "name": "Tell Deir Alla",
+        "description": "An ancient mound in the Jordan Valley where a famous inscription mentioning the prophet Balaam was found.",
+        "image": "images/sites/deir-alla.jpg",
+        "imageAlt": "Archaeological mound at Tell Deir Alla",
+        "wiki": "https://en.wikipedia.org/wiki/Deir_Alla"
+      }
+    ]
+  },
+  "madaba": {
+    "name": "Madaba",
+    "intro": "Madaba is known as the city of mosaics, with Byzantine-era floors and some of the most important Christian sites in Jordan.",
+    "sites": [
+      {
+        "name": "Madaba Mosaic Map",
+        "description": "A 6th-century floor mosaic in the Greek Orthodox Church of St George, showing a map of the Holy Land.",
+        "image": "images/sites/madaba-map.jpg",
+        "imageAlt": "The Madaba mosaic map",
+        "wiki": "https://en.wikipedia.org/wiki/Madaba_Map"
+      },
+      {
+        "name": "Mount Nebo",
+        "description": "The mountain where Moses is said to have seen the Promised Land, with a Byzantine church and mosaics.",
+        "image": "images/sites/mount-nebo.jpg",
+        "imageAlt": "View from Mount Nebo",
+        "wiki": "https://en.wikipedia.org/wiki/Mount_Nebo"
+      },
+      {
+        "name": "Umm ar-Rasas",
+        "description": "A UNESCO World Heritage Site: a Roman military camp that grew into a Byzantine and early Islamic town with mosaic-floored churches.",
+        "image": "images/sites/umm-ar-rasas.jpg",
+        "imageAlt": "Ruins of Umm ar-Rasas",
+        "wiki": "https://en.wikipedia.org/wiki/Umm_ar-Rasas"
+      }
+    ]
+  },
+  "karak": {
+    "name": "Karak",
+    "intro": "Karak is a southern governorate on the King's Highway, with a famous castle and sites near the Dead Sea.",
+    "sites": [
+      {
+        "name": "Karak Castle",
+        "description": "A large castle begun by the Crusaders in the 1140s, later held by the Ayyubids and the Mamluks.",
+        "image": "images/sites/karak-castle.jpg",
+        "imageAlt": "Karak Castle on its hilltop",
+        "wiki": "https://en.wikipedia.org/wiki/Kerak_Castle"
+      },
+      {
+        "name": "Deir Ain Abata (Lot's Cave)",
+        "description": "A Byzantine church and monastery built around a cave traditionally linked to the story of Lot, near the Dead Sea.",
+        "image": "images/sites/deir-ain-abata.jpg",
+        "imageAlt": "Church at Deir Ain Abata",
+        "wiki": "https://en.wikipedia.org/wiki/Monastery_of_St_Lot"
+      }
+    ]
+  },
+  "tafilah": {
+    "name": "Tafilah",
+    "intro": "Tafilah is a mountainous governorate in the south with sites from the Edomite and Nabataean periods.",
+    "sites": [
+      {
+        "name": "Khirbet et-Tannur",
+        "description": "A Nabataean temple on a hilltop above Wadi al-Hasa, dating from the 1st century BC.",
+        "image": "images/sites/khirbet-tannur.jpg",
+        "imageAlt": "The hilltop temple of Khirbet et-Tannur",
+        "wiki": "https://en.wikipedia.org/wiki/Khirbet_et-Tannur"
+      },
+      {
+        "name": "Busayra (Bozrah)",
+        "description": "An Iron Age site that was an important city of Edom, mentioned in the Bible.",
+        "image": "images/sites/busayra.jpg",
+        "imageAlt": "Archaeological site of Busayra",
+        "wiki": "https://en.wikipedia.org/wiki/Busaira,_Jordan"
+      }
+    ]
+  },
+  "maan": {
+    "name": "Ma'an",
+    "intro": "Ma'an in the south is home to Jordan's most famous site, the Nabataean capital of Petra, along with a Crusader castle.",
+    "sites": [
+      {
+        "name": "Petra",
+        "description": "The rock-cut capital of the Nabataeans, a UNESCO World Heritage Site famous for the Treasury (Al-Khazneh) and the Monastery.",
+        "image": "images/sites/petra.jpg",
+        "imageAlt": "The Treasury at Petra",
+        "wiki": "https://en.wikipedia.org/wiki/Petra"
+      },
+      {
+        "name": "Shobak Castle",
+        "description": "A Crusader castle founded in 1115 on a rocky hill, known to the Crusaders as Montreal.",
+        "image": "images/sites/shobak-castle.jpg",
+        "imageAlt": "Shobak Castle",
+        "wiki": "https://en.wikipedia.org/wiki/Montreal_(castle)"
+      }
+    ]
+  },
+  "aqaba": {
+    "name": "Aqaba",
+    "intro": "Aqaba is Jordan's only coastal governorate, a port on the Red Sea for thousands of years, and it includes the desert landscape of Wadi Rum.",
+    "sites": [
+      {
+        "name": "Ayla (Early Islamic Aqaba)",
+        "description": "The ruins of an early Islamic port town, one of the earliest planned cities of the Islamic period.",
+        "image": "images/sites/ayla.jpg",
+        "imageAlt": "Ruins of Ayla in Aqaba",
+        "wiki": "https://en.wikipedia.org/wiki/Aqaba"
+      },
+      {
+        "name": "Aqaba Fort",
+        "description": "A Mamluk-era fort by the sea, later used by the Ottomans and linked to the Arab Revolt.",
+        "image": "images/sites/aqaba-fort.jpg",
+        "imageAlt": "Aqaba Fort by the sea",
+        "wiki": "https://en.wikipedia.org/wiki/Aqaba"
+      },
+      {
+        "name": "Wadi Rum",
+        "description": "A UNESCO World Heritage Site: a desert valley with ancient rock carvings and the remains of a Nabataean temple.",
+        "image": "images/sites/wadi-rum.jpg",
+        "imageAlt": "Sandstone cliffs of Wadi Rum",
+        "wiki": "https://en.wikipedia.org/wiki/Wadi_Rum"
+      }
+    ]
+  }
+}
