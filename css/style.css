@@ -226,3 +226,20 @@ a.site-card:hover{
     font-size: 0.9rem;
     text-decoration: underline;
 }
+
+
+
+.about-page .button{
+    display: inline-block;
+    margin-top: 8px;
+    padding: 12px 24px;
+    background: var(--darkbrown);
+    color: var(--cream);
+    border-radius: 999px;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.about-page .button:hover{
+    opacity: 0.85;
+}
