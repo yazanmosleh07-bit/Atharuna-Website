@@ -4,6 +4,15 @@ const nameEl = document.getElementById('city-name');
 const introEl = document.getElementById('city-intro');
 const sitesEl = document.getElementById('sites');
 
+function makeLink(text, href) {
+    const a = document.createElement('a');
+    a.textContent = text;
+    a.href = href;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    return a;
+}
+
 fetch('data/cities.json')
     .then(function (res) { return res.json(); })
     .then(function (data) {
@@ -19,37 +28,50 @@ fetch('data/cities.json')
         introEl.textContent = city.intro;
 
         city.sites.forEach(function (site) {
-    // a clickable link if the site has a wiki page, a plain card otherwise
-    const card = document.createElement(site.wiki ? 'a' : 'article');
-    card.className = 'site-card';
-    if (site.wiki) {
-        card.href = site.wiki;
-        card.target = '_blank';
-        card.rel = 'noopener';
-    }
+            const card = document.createElement('article');
+            card.className = 'site-card';
 
-    const img = document.createElement('img');
-    img.src = site.image;
-    img.alt = site.imageAlt;
-    img.loading = 'lazy';
+            const img = document.createElement('img');
+            img.src = site.image;
+            img.alt = site.imageAlt;
+            img.loading = 'lazy';
 
-    const title = document.createElement('h3');
-    title.textContent = site.name;
+            const title = document.createElement('h3');
+            title.textContent = site.name;
 
-    const text = document.createElement('p');
-    text.textContent = site.description;
+            const text = document.createElement('p');
+            text.textContent = site.description;
 
-    card.append(img, title, text);
+            card.append(img, title, text);
 
-    if (site.wiki) {
-        const more = document.createElement('span');
-        more.className = 'read-more';
-        more.textContent = 'Read more on Wikipedia →';
-        card.appendChild(more);
-    }
+            // practical info: only shown when the data has it
+            const details = document.createElement('ul');
+            details.className = 'details';
+            [['Opening hours', site.hours], ['Tickets', site.tickets]].forEach(function (pair) {
+                if (!pair[1]) return;
+                const li = document.createElement('li');
+                const label = document.createElement('strong');
+                label.textContent = pair[0] + ': ';
+                li.append(label, pair[1]);
+                details.appendChild(li);
+            });
+            if (details.children.length > 0) card.appendChild(details);
 
-    sitesEl.appendChild(card);
-});
+            // links: the map link needs no extra data
+            const links = document.createElement('div');
+            links.className = 'links';
+            const query = site.mapQuery || (site.name + ' ' + city.name + ' Jordan');
+            links.appendChild(makeLink(
+                'Open in Google Maps',
+                'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query)
+            ));
+            if (site.wiki) {
+                links.appendChild(makeLink('Read more on Wikipedia', site.wiki));
+            }
+            card.appendChild(links);
+
+            sitesEl.appendChild(card);
+        });
     })
     .catch(function () {
         nameEl.textContent = 'Could not load the data';

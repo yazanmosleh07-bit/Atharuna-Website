@@ -25,3 +25,14 @@ cities.forEach(function (city) {
         window.location.href = 'city.html?city=' + city.id;
     });
 });
+
+// the dead sea hover
+const sea = document.querySelector('.water');
+
+sea.addEventListener('mouseenter', function () {
+    label.textContent = 'Dead Sea';
+});
+
+sea.addEventListener('mouseleave', function () {
+    label.textContent = defaultText;
+});

@@ -243,3 +243,54 @@ a.site-card:hover{
 .about-page .button:hover{
     opacity: 0.85;
 }
+
+/*The Labe Above The Map*/
+#city-label{
+    margin-bottom: 16px;
+    font-size: 1.6rem;
+    min-height: 1.6em;
+}
+
+
+/*BacK Button In The City Page*/
+.back{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--mapbg);
+    color: var(--darkbrown);
+    margin-bottom: 16px;
+    transition: background 0.2s;
+}
+
+.back:hover{
+    background: var(--mapcolor);
+}
+
+
+
+.details{
+    list-style: none;
+    padding: 0 16px;
+    margin: 8px 0 0;
+    font-size: 0.95rem;
+}
+
+.details li{
+    margin-bottom: 4px;
+}
+
+.links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 12px 16px 16px;
+}
+
+.links a{
+    color: var(--darkbrown);
+    font-size: 0.95rem;
+}
