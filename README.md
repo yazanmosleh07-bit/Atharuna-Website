@@ -4,6 +4,8 @@ Atharuna means "our antiquities". It's a small website for finding historical pl
 
 I built it as a university project. It started as a requirements analysis (who would use a site like this, and what do they actually need to do?), and then I designed and coded it myself, with Claude (an AI assistant) helping along the way. The site is in English for now, since that's what most tourists will read.
 
+You can use the Website from [Here](https://yazanmosleh07-bit.github.io/Atharuna-Website/)
+
 ## How it's put together
 
 It's plain HTML, CSS and JavaScript, with no frameworks.
