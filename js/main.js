@@ -1,6 +1,8 @@
 const cities = document.querySelectorAll('.city');
 const label = document.getElementById('city-label');
-const defaultText = 'Hover over a city';
+const isTouch = window.matchMedia('(hover: none)').matches;
+const defaultText = isTouch ? 'Tap a city' : 'Hover over a city';
+label.textContent = defaultText;
 const names = {};
 
 // load the display names from the same JSON the city page uses

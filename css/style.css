@@ -294,3 +294,34 @@ a.site-card:hover{
     color: var(--darkbrown);
     font-size: 0.95rem;
 }
+
+
+
+@media (max-width: 600px){
+    header{
+        flex-wrap: wrap;
+        gap: 8px 16px;
+        padding: 12px 16px;
+    }
+
+    header a{
+        font-size: 1.2rem;
+    }
+
+    nav{
+        gap: 16px;
+    }
+
+    h1{
+        font-size: 1.6rem;
+    }
+
+    .map-box{
+        padding: 12px;
+        border-radius: 16px;
+    }
+
+    .city-page{
+        padding: 16px 12px;
+    }
+}
